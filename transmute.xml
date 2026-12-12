@@ -11,8 +11,8 @@
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
   <Support>https://github.com/transmute-app/transmute/issues</Support>
-  <Project>https://github.com/transmute-app/transmute</Project>
-  <Overview>Transmute is a free, open source, self-hosted file converter built for privacy and automation. Convert images, video, audio, documents, spreadsheets, subtitles, and fonts entirely locally, with no file size limits and no third-party access to your files.</Overview>
+  <Project>https://transmute.sh/</Project>
+  <Overview>Convert and compress images, PDFs, video and audio on your Unraid server. Transmute lets you choose a different output format for each file in a batch. Give each user a separate workspace or automate conversions with the REST API and n8n.</Overview>
   <Category>Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:3313]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/transmute-app/unraid-template/main/transmute.xml</TemplateURL>
